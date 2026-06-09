@@ -1,0 +1,45 @@
+{
+  "name": "presence_pens",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "axios-cookiejar-support": "^4.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.1",
+    "module-alias": "^2.2.3",
+    "node-cron": "^4.2.1",
+    "qs": "^6.10.3",
+    "tough-cookie": "^4.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint .",
+    "format": "prettier . --write"
+  },
+  "author": {
+    "name": "Defri Indra Mahardika",
+    "email": "defrindr@gmail.com"
+  },
+  "description": "A simple library to make presence API calls",
+  "keywords": [
+    "presence",
+    "api",
+    "library"
+  ],
+  "homepage": "https://github.com/defrindr/ethol-autopresence",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/defrindr/ethol-autopresence"
+  },
+  "_moduleAliases": {
+    "@": "."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.12.0",
+    "eslint": "^9.12.0",
+    "globals": "^15.10.0",
+    "prettier": "3.3.3"
+  }
+}
