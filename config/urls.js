@@ -1,7 +1,7 @@
 let BASE_URL = "https://ethol.pens.ac.id/";
 let URL_BASE_LOGIN = "https://login.pens.ac.id";
 let URL_LOGIN =
-  URL_BASE_LOGIN + "/cas/login?service=http%3A%2F%2Fethol.pens.ac.id%2Fcas%2F";
+URL_BASE_LOGIN + "/cas/login?service=https%3A%2F%2Fethol.pens.ac.id%2Fapi%2Fauth%2Fcas-callback";
 let URL_DASHBOARD = BASE_URL + "mahasiswa/beranda";
 let URL_CEK_NOTIF = BASE_URL + "api/notifikasi/mahasiswa-belum-baca";
 let URL_PRESENSI = BASE_URL + "api/presensi/mahasiswa";
